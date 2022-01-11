@@ -1,8 +1,8 @@
 # Identificador del token
-**Blockchain:** Polygon
-**Token ERC20 de la DAO:** LA PALMA DAO TOKEN (LPD) **0x3924da4fb1070612433f89b459b60e6f49b6bea6**
+* **Blockchain:** Polygon
+* **Token ERC20 de la DAO:** LA PALMA DAO TOKEN (LPD) **0x3924da4fb1070612433f89b459b60e6f49b6bea6**
 # Pools de liquidez
-## Sushiswap
+## [Sushiswap](https://app.sushi.com/es/swap?inputCurrency=0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270&outputCurrency=0x3924da4FB1070612433F89B459b60E6f49b6BEA6)
 # Token de fidelización de clientes
 * Aunque el token LPD tenga un valor líquido en un pool de liquidez, fiscalmente no sea posible usarlo como moneda de intercambio, pero sí como token de fidelización, tal como se hace en gimnasios, cafeterías, tiendas, etc., donde presentando un vale, una tarjeta, una pulsera o similar, se obtienen descuentos.
 * LPD puede usarse como token de fidelización siendo admitido por comercios y usado por afectados.
