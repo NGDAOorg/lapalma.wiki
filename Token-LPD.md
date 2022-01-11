@@ -12,7 +12,7 @@
 * Los comercios que admitan LPDs deberán estar dados de alta en una base de datos para conocimiento de los clientes.
 * El comerciante indicará el porcentaje máximo de descuento que está dispuesto a hacer en cada compra, importe mínimo de cada compra y cuantos tokens pide a cambio de cada euro descontado.
 * También indicará si está dispuesto a entregar LPDs por cada compra y cuantos LPDs por cada euro de compra, si esta entrega es sólo para damnificados o para cualquier cliente.
-* Si está interesado en participar con su negocio en esta iniciativa, puede rellenar [este formulario]{https://docs.google.com/forms/d/e/1FAIpQLSfv8JruyAGnWtXfzZmoew6eKeDlvQh432EkK6-_frMWBiOA2Q/viewform?usp=sf_link}
+* Si está interesado en participar con su negocio en esta iniciativa, puede rellenar [este formulario](https://docs.google.com/forms/d/e/1FAIpQLSfv8JruyAGnWtXfzZmoew6eKeDlvQh432EkK6-_frMWBiOA2Q/viewform?usp=sf_link)
 ## Clientes
 * Los clientes, si son damnificados, tendrán tokens propios adquiridos en La Palma DAO.
 * Los clientes también pueden adquirir tokens al efectuar una compra en un comercio adherido al programa LPD. 
